@@ -1,0 +1,32 @@
+Discovery Piscine - AI Fundamentals — 42 Amman
+
+# MINUTES — AUBE Marketing Launch Meeting
+
+- Date: Not specified in the transcript.
+- Participants: Project Manager (Speaker 1), Marek, Leo, Sofia.
+
+## DECISIONS
+
+- The final retail price of the AUBE bedside lamp is €79, replacing the initial proposal of €89.
+- The photo shoot will take place in 14 days because the photographer is unavailable on the original date.
+- Thomas will prepare the 3 matt brass prototypes within 9 days, before the photo shoot.
+- Sofia will prepare the photo shoot brief within 7 days.
+- The proposed advertising budget is €12,000 instead of €15,000, subject to approval by the finance department.
+- The final decision about influencers will be postponed until the advertising budget is approved and Leo provides a list with cost estimates.
+
+## ACTIONS
+
+| What | Who | By when |
+|------|-----|---------|
+| Confirm the new photo shoot date with the photographer. | Project Manager (Speaker 1) | As soon as possible |
+| Prepare the 3 matt brass prototypes. | Thomas | In 9 days |
+| Prepare and send the photo shoot brief. | Sofia | Within 7 days |
+| Redo the advertising budget breakdown based on €12,000. | Leo | Within 4 days |
+| Request approval for the €12,000 advertising budget from the finance department. | Marek | In 8 days |
+| Send the influencer list with estimated costs. | Leo | In 8 days |
+
+## OPEN ISSUES
+
+- The €12,000 advertising budget is not yet approved by the finance department.
+- The influencer strategy has not been decided. It is still unclear whether influencers will be paid or receive lamps in exchange for promotion.
+- The final influencer selection and approach will be discussed after the budget approval and review of Leo's cost estimates.
